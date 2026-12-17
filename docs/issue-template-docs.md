@@ -77,7 +77,8 @@ Para que uma tarefa seja movida para esta coluna, ela deve possuir um contexto m
 
 * Descrição do que precisa ser feito.
 * Requisitos ou regras de negócio.
-* Critérios de aceitação.
+* Critérios de aceitação no formato EARS.
+* O que está fora de escopo.
 * Referências necessárias.
 * [Módulo](#module) pai corretamente vinculado.
 
@@ -263,7 +264,16 @@ As Tasks percorrem as colunas operacionais do [board](#board) e devem estar vinc
 
 ## ✅ Critérios de Aceitação
 
-<!-- Defina como saberemos se a solicitação foi corretamente implementada (testes, comportamento esperado, etc.). -->
+<!-- Um critério por linha, no formato EARS, com valores concretos:
+- [ ] QUANDO <ação ou evento> ENTÃO o sistema DEVE <resultado>
+- [ ] SE <caso indesejado ou erro> ENTÃO o sistema DEVE <resposta>
+- [ ] ENQUANTO <estado> o sistema DEVE <comportamento>
+- [ ] O sistema DEVE <regra que vale sempre>
+Regras levam exemplos logo abaixo, incluindo o caso de fronteira (ex.: 24% → aprovado; 26% → reprovado; exatamente 25% → ?). -->
+
+## 🚫 Fora de escopo
+
+<!-- O que fica de fora e por quê: funcionalidades vizinhas, casos deixados de fora de propósito, o que não deve ser mexido. -->
 
 ## 🔗 Referências
 
